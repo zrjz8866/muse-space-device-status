@@ -1,0 +1,13 @@
+{
+  "description": "在 Muse 的 Space 里实时查看 Muse 专用机的运行状态。",
+  "entry": "client/dist/index.html",
+  "name": "Muse专用机状态",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "musezhuan-yong-ji-zhuang-tai",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}

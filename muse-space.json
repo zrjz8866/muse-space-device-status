@@ -1,0 +1,15 @@
+{
+  "spec": "1",
+  "name": "Muse专用机状态",
+  "version": "1.0.0",
+  "category": "开发者",
+  "tags": [
+    "状态监控",
+    "专用机",
+    "内存",
+    "CPU"
+  ],
+  "summary": "每5秒查看专用机内存、CPU、磁盘与网络实时状态。",
+  "requiredApps": [],
+  "cover": "screenshots/01.png"
+}
